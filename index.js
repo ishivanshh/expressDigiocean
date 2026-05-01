@@ -24,7 +24,6 @@ app.get('/getAllTeas', (req , res) => {
 
 app.get('/getTeaById/:id', (req , res) => {
     const tea = teaData.find(t => t.id === parseInt(req.params.id));
-
     if(!tea){
         return res.status(404).send('Tea not found');
     }
