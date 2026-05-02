@@ -1,0 +1,15 @@
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/teas\",\"status\":\"201\",\"responseTime\":\"3.710\"}","timestamp":"2026-05-02T09:11:19.507Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/teas\",\"status\":\"201\",\"responseTime\":\"0.472\"}","timestamp":"2026-05-02T09:11:32.997Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Creating a new tea","timestamp":"2026-05-02T09:13:33.813Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/teas\",\"status\":\"201\",\"responseTime\":\"6.047\"}","timestamp":"2026-05-02T09:13:33.819Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"GET\",\"url\":\"/getAllTeas\",\"status\":\"500\",\"responseTime\":\"2.879\"}","timestamp":"2026-05-02T09:14:57.082Z"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"Getting all teas","timestamp":"2026-05-02T09:15:42.574Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"GET\",\"url\":\"/getAllTeas\",\"status\":\"200\",\"responseTime\":\"6.154\"}","timestamp":"2026-05-02T09:15:42.581Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Creating a new tea","timestamp":"2026-05-02T09:15:51.008Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/teas\",\"status\":\"201\",\"responseTime\":\"0.625\"}","timestamp":"2026-05-02T09:15:51.009Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Creating a new tea","timestamp":"2026-05-02T09:15:51.965Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/teas\",\"status\":\"201\",\"responseTime\":\"1.906\"}","timestamp":"2026-05-02T09:15:51.967Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Creating a new tea","timestamp":"2026-05-02T09:15:52.620Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/teas\",\"status\":\"201\",\"responseTime\":\"0.885\"}","timestamp":"2026-05-02T09:15:52.621Z"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"Getting all teas","timestamp":"2026-05-02T09:15:55.632Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"GET\",\"url\":\"/getAllTeas\",\"status\":\"200\",\"responseTime\":\"1.633\"}","timestamp":"2026-05-02T09:15:55.635Z"}
